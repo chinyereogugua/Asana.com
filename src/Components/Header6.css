@@ -1,0 +1,14 @@
+.header6-comtainer{
+ height: 200PX;
+  background-color: white;
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+}
+
+.header6-comtainer img {
+  width: 150px;
+  object-fit: contain;
+}

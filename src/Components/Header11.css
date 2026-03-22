@@ -1,0 +1,24 @@
+.header11-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+
+}
+
+.header11-column {
+  width: 15%;
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  color: white;
+}
+.header11-column h4{
+    margin-bottom: 20px;
+    font-size: 15px;
+}
+.header11-column p{
+    margin-bottom: 8px;
+    font-size: 17px;
+}
